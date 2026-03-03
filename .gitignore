@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Cargo lockfile (library crate)
+Cargo.lock
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
